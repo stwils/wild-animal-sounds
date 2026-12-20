@@ -1,0 +1,362 @@
+[
+ {
+  "id": "lion",
+  "animal": "Lion",
+  "kind": "Photo",
+  "title": "020 The lion king Snyggve in the Serengeti National Park Photo by Giles Laurent",
+  "author": "Giles Laurent",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:020_The_lion_king_Snyggve_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
+ },
+ {
+  "id": "lion",
+  "animal": "Lion",
+  "kind": "Sound",
+  "title": "Lion sound effect",
+  "author": "Zagzav12",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lion_sound_effect.wav"
+ },
+ {
+  "id": "elephant",
+  "animal": "Elephant",
+  "kind": "Photo",
+  "title": "178 Male African bush elephant in Etosha National Park Photo by Giles Laurent",
+  "author": "Giles Laurent",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:178_Male_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg"
+ },
+ {
+  "id": "elephant",
+  "animal": "Elephant",
+  "kind": "Sound",
+  "title": "Elephant sound effect",
+  "author": "Zagzav12",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Elephant_sound_effect.wav"
+ },
+ {
+  "id": "monkey",
+  "animal": "Monkey",
+  "kind": "Photo",
+  "title": "Hylobates lar pair of white and black 01",
+  "author": "User:MatthiasKabel",
+  "license": "CC BY 2.5",
+  "source": "https://commons.wikimedia.org/wiki/File:Hylobates_lar_pair_of_white_and_black_01.jpg"
+ },
+ {
+  "id": "monkey",
+  "animal": "Monkey",
+  "kind": "Sound",
+  "title": "Gibbon Rehabilitation Project - Phuket - 20131029 - Cris de singes 1",
+  "author": "Clément Bucco-Lechat",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gibbon_Rehabilitation_Project_-_Phuket_-_20131029_-_Cris_de_singes_1.ogg"
+ },
+ {
+  "id": "tiger",
+  "animal": "Tiger",
+  "kind": "Photo",
+  "title": "Bengal tiger (Panthera tigris tigris) female 3 crop",
+  "author": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female_3_crop.jpg"
+ },
+ {
+  "id": "tiger",
+  "animal": "Tiger",
+  "kind": "Sound",
+  "title": "Tiger sound effect",
+  "author": "Zagzav12",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tiger_sound_effect.wav"
+ },
+ {
+  "id": "hippo",
+  "animal": "Hippo",
+  "kind": "Photo",
+  "title": "Portrait Hippopotamus in the water",
+  "author": "Muhammad Mahdi Karim",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Portrait_Hippopotamus_in_the_water.jpg"
+ },
+ {
+  "id": "hippo",
+  "animal": "Hippo",
+  "kind": "Sound",
+  "title": "Hippopotamus sound effect",
+  "author": "Zagzav12",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hippopotamus_sound_effect.wav"
+ },
+ {
+  "id": "bear",
+  "animal": "Bear",
+  "kind": "Photo",
+  "title": "GrizzlyBearJeanBeaufort",
+  "author": "Jean Beaufort",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:GrizzlyBearJeanBeaufort.jpg"
+ },
+ {
+  "id": "bear",
+  "animal": "Bear",
+  "kind": "Sound",
+  "title": "Grizzly bear sound effect",
+  "author": "Zagzav12",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Grizzly_bear_sound_effect.wav"
+ },
+ {
+  "id": "wolf",
+  "animal": "Wolf",
+  "kind": "Photo",
+  "title": "Eurasian wolf 2",
+  "author": "User:Mas3cf",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Eurasian_wolf_2.jpg"
+ },
+ {
+  "id": "wolf",
+  "animal": "Wolf",
+  "kind": "Sound",
+  "title": "Wolves, Yellowstone National Park",
+  "author": "National Park Service",
+  "license": "Public domain (U.S. National Park Service)",
+  "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-wolves.htm"
+ },
+ {
+  "id": "owl",
+  "animal": "Owl",
+  "kind": "Photo",
+  "title": "Spotted Owl Shasta–Trinity National Forest",
+  "author": "Polinova",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Spotted_Owl_Shasta%E2%80%93Trinity_National_Forest.jpg"
+ },
+ {
+  "id": "owl",
+  "animal": "Owl",
+  "kind": "Sound",
+  "title": "Spotted Owl, Yosemite National Park",
+  "author": "National Park Service",
+  "license": "Public domain (U.S. National Park Service)",
+  "source": "https://www.nps.gov/subjects/sound/sounds-spotted-owl.htm"
+ },
+ {
+  "id": "frog",
+  "animal": "Frog",
+  "kind": "Photo",
+  "title": "Pacific Tree Frog (Pseudacris regilla) 3",
+  "author": "The High Fin Sperm Whale",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Pacific_Tree_Frog_(Pseudacris_regilla)_3.JPG"
+ },
+ {
+  "id": "frog",
+  "animal": "Frog",
+  "kind": "Sound",
+  "title": "Boreal Chorus Frogs, Yellowstone National Park",
+  "author": "National Park Service",
+  "license": "Public domain (U.S. National Park Service)",
+  "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-chorusfrogs.htm"
+ },
+ {
+  "id": "snake",
+  "animal": "Snake",
+  "kind": "Photo",
+  "title": "Crotalus oreganus",
+  "author": "Connor Long",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Crotalus_oreganus.jpg"
+ },
+ {
+  "id": "snake",
+  "animal": "Snake",
+  "kind": "Sound",
+  "title": "Rattlesnake",
+  "author": "unknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Rattlesnake.ogg"
+ },
+ {
+  "id": "whale",
+  "animal": "Whale",
+  "kind": "Photo",
+  "title": "Humpback whale breaching off Cabo San Lucas",
+  "author": "Juan Cruzado Cortés",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Humpback_whale_breaching_off_Cabo_San_Lucas.jpg"
+ },
+ {
+  "id": "whale",
+  "animal": "Whale",
+  "kind": "Sound",
+  "title": "Humpback whale moo",
+  "author": "National Park Service",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Humpback_whale_moo.ogg"
+ },
+ {
+  "id": "parrot",
+  "animal": "Parrot",
+  "kind": "Photo",
+  "title": "Scarlet macaw (Ara macao cyanopterus) Copan",
+  "author": "Charles J. Sharp",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Scarlet_macaw_(Ara_macao_cyanopterus)_Copan.jpg"
+ },
+ {
+  "id": "parrot",
+  "animal": "Parrot",
+  "kind": "Sound",
+  "title": "Kampfgeschrei Graupapagei",
+  "author": "Oceancetaceen Alice Chodura",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kampfgeschrei_Graupapagei.ogg"
+ },
+ {
+  "id": "orca",
+  "animal": "Orca",
+  "kind": "Photo",
+  "title": "Killerwhales jumping",
+  "author": "Robert Pittman",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Killerwhales_jumping.jpg"
+ },
+ {
+  "id": "orca",
+  "animal": "Orca",
+  "kind": "Sound",
+  "title": "Killer Whale, Glacier Bay National Park",
+  "author": "National Park Service",
+  "license": "Public domain (U.S. National Park Service)",
+  "source": "https://www.nps.gov/subjects/sound/sounds-orca.htm"
+ },
+ {
+  "id": "sealion",
+  "animal": "Sea Lion",
+  "kind": "Photo",
+  "title": "Steller sea lion bull",
+  "author": "unknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Steller_sea_lion_bull.jpg"
+ },
+ {
+  "id": "sealion",
+  "animal": "Sea Lion",
+  "kind": "Sound",
+  "title": "Steller sea lions at South Marble Island, Glacier Bay National Park",
+  "author": "National Park Service",
+  "license": "Public domain (U.S. National Park Service)",
+  "source": "https://www.nps.gov/glba/learn/nature/marble-islands-soundscape-gallery.htm"
+ },
+ {
+  "id": "elk",
+  "animal": "Elk",
+  "kind": "Photo",
+  "title": "Jasper.Wapiti-Hirsch.P1033401",
+  "author": "Membeth",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Jasper.Wapiti-Hirsch.P1033401.jpg"
+ },
+ {
+  "id": "elk",
+  "animal": "Elk",
+  "kind": "Sound",
+  "title": "Elk Bugle One, Yellowstone National Park",
+  "author": "National Park Service",
+  "license": "Public domain (U.S. National Park Service)",
+  "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-elk.htm"
+ },
+ {
+  "id": "eagle",
+  "animal": "Eagle",
+  "kind": "Photo",
+  "title": "Bald eagle about to fly in Alaska (2016)",
+  "author": "Andy Morffew from Itchen Abbas, Hampshire, UK",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bald_eagle_about_to_fly_in_Alaska_(2016).jpg"
+ },
+ {
+  "id": "eagle",
+  "animal": "Eagle",
+  "kind": "Sound",
+  "title": "Bald Eagle, Yellowstone National Park",
+  "author": "National Park Service",
+  "license": "Public domain (U.S. National Park Service)",
+  "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-goldeneagle.htm"
+ },
+ {
+  "id": "raven",
+  "animal": "Raven",
+  "kind": "Photo",
+  "title": "Corvus corax clarionensis, Point Reyes National Seashore",
+  "author": "Frank Schulenburg",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Corvus_corax_clarionensis,_Point_Reyes_National_Seashore.jpg"
+ },
+ {
+  "id": "raven",
+  "animal": "Raven",
+  "kind": "Sound",
+  "title": "Common Raven, Yellowstone National Park",
+  "author": "NPS / David Restivo",
+  "license": "Public domain (U.S. National Park Service)",
+  "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-raven.htm"
+ },
+ {
+  "id": "woodpecker",
+  "animal": "Woodpecker",
+  "kind": "Photo",
+  "title": "PileatedWoodpeckerFeedingonTree, crop",
+  "author": "Joshlaymon",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:PileatedWoodpeckerFeedingonTree,_crop.jpg"
+ },
+ {
+  "id": "woodpecker",
+  "animal": "Woodpecker",
+  "kind": "Sound",
+  "title": "Pileated Woodpecker",
+  "author": "G. McGrane",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Pileated_Woodpecker.ogg"
+ },
+ {
+  "id": "goose",
+  "animal": "Goose",
+  "kind": "Photo",
+  "title": "Canada goose on Seedskadee NWR (27826185489)",
+  "author": "USFWS Mountain-Prairie",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Canada_goose_on_Seedskadee_NWR_(27826185489).jpg"
+ },
+ {
+  "id": "goose",
+  "animal": "Goose",
+  "kind": "Sound",
+  "title": "Canada Goose, Yellowstone National Park",
+  "author": "NPS & MSU Acoustic Atlas / Jennifer Jerrett",
+  "license": "Public domain (U.S. National Park Service)",
+  "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-canadagoose.htm"
+ },
+ {
+  "id": "loon",
+  "animal": "Loon",
+  "kind": "Photo",
+  "title": "Gavia immer -Minocqua, Wisconsin, USA -swimming-8",
+  "author": "John Picken from Chicago, USA",
+  "license": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Gavia_immer_-Minocqua,_Wisconsin,_USA_-swimming-8.jpg"
+ },
+ {
+  "id": "loon",
+  "animal": "Loon",
+  "kind": "Sound",
+  "title": "Common Loon, Yellowstone National Park",
+  "author": "NPS & MSU Acoustic Atlas / Jennifer Jerrett",
+  "license": "Public domain (U.S. National Park Service)",
+  "source": "https://www.nps.gov/yell/learn/photosmultimedia/sounds-commonloon.htm"
+ }
+]

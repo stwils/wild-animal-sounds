@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>Wild Animal Sounds</title>
+  <meta name="theme-color" content="#FBF6EE">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Animals">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" type="image/png" href="icons/icon-192.png">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <main id="grid" class="grid" aria-label="Animals"></main>
+
+  <!-- Parent gate: press and hold -->
+  <button id="parentBtn" class="parent-btn" aria-label="Grown-ups: press and hold">
+    <svg viewBox="0 0 44 44" aria-hidden="true">
+      <circle class="ring-bg" cx="22" cy="22" r="19"/>
+      <circle class="ring" cx="22" cy="22" r="19"/>
+      <path d="M16 20v-3a6 6 0 0 1 12 0v3" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+      <rect x="13.5" y="20" width="17" height="12" rx="3" fill="currentColor"/>
+    </svg>
+  </button>
+  <div id="holdHint" class="hold-hint">Keep holding…</div>
+
+  <!-- Full-screen animal stage -->
+  <div id="stage" class="stage" hidden>
+    <div class="backdrop"></div>
+    <div id="card" class="card">
+      <div class="flipper">
+        <div class="face front">
+          <div class="art"></div>
+          <div class="label"></div>
+        </div>
+        <div class="face back">
+          <img class="photo" alt="">
+          <div class="label pill"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Grown-ups panel -->
+  <div id="panel" class="panel" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="panelTitle">
+      <header>
+        <h1 id="panelTitle">Grown-ups</h1>
+        <button id="panelDone" class="btn primary">Done</button>
+      </header>
+      <div class="sheet-body">
+        <section>
+          <h2>When a picture is tapped</h2>
+          <label class="toggle"><span>Say the animal’s name first</span><input type="checkbox" id="optName"><i></i></label>
+          <label class="toggle"><span>Flip to a real photo</span><input type="checkbox" id="optPhoto"><i></i></label>
+        </section>
+        <section>
+          <h2>Record your own voice</h2>
+          <p class="note">Tap <b>Record</b>, say the name, and tap again to stop. Your recording replaces the built-in voice on this iPad only.</p>
+          <ul id="voiceList" class="voice-list"></ul>
+        </section>
+        <section>
+          <h2>Make it toddler-proof</h2>
+          <ol class="tips">
+            <li><b>Add to Home Screen:</b> in Safari tap Share, then <i>Add to Home Screen</i>. It opens full-screen and works offline.</li>
+            <li><b>Lock the iPad to this app:</b> Settings → Accessibility → Guided Access → On. Open the app, triple-click the top (or Home) button, and tap Start. Triple-click again to leave.</li>
+            <li><b>Volume:</b> set it before handing over. Guided Access can disable the volume buttons.</li>
+          </ol>
+        </section>
+        <section>
+          <h2>Credits</h2>
+          <p class="note">Photos and recordings are openly licensed. Thank you to the people who shared them.</p>
+          <ul id="credits" class="credits"></ul>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
