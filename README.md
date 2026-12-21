@@ -40,7 +40,7 @@ GitHub Pages, Netlify or Cloudflare Pages).
 | `index.html`, `css/app.css`, `js/app.js` | The app |
 | `js/animals.js` | Animal list, tile colors and the hand-drawn SVG illustrations |
 | `media/calls/` | Real animal calls, trimmed to 3–6 s and loudness-matched (AAC) |
-| `media/names/` | Spoken names (macOS "Samantha" voice) |
+| `media/names/` | Spoken names (Kokoro neural voice "Heart", made with `tools/names.py`) |
 | `media/photos/` | Real photos shown on the back of each card |
 | `media/credits.json` | Author, license and source for every photo and sound |
 | `sw.js`, `manifest.webmanifest`, `icons/` | Home Screen install and offline support |
