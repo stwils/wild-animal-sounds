@@ -1,5 +1,5 @@
 // Offline support: everything is cached on first visit, then served from the cache.
-const VERSION = 'v2';
+const VERSION = 'v3';
 const CACHE = `wild-animal-sounds-${VERSION}`;
 
 const IDS = [
